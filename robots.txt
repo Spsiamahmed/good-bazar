@@ -1,0 +1,19 @@
+# Good Bazar — robots.txt
+# Per seo-technical: allow Googlebot for search indexing.
+# AI search crawlers are allowed for citability (OAI-SearchBot, Claude-SearchBot, PerplexityBot).
+# Training-only crawlers are blocked below — remove those blocks if you want AI training use.
+# Do NOT block Googlebot, OAI-SearchBot or Claude-SearchBot if you want to appear in AI search answers.
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.goodbazarbay.com/sitemap.xml
